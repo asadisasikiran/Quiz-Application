@@ -1,0 +1,89 @@
+body {
+  background: url("https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0") no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.app-title {
+  color: #ffffff;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  text-decoration: underline;
+  letter-spacing: 5px;
+  font-weight: 700;
+}
+
+.App {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  width: 600px;
+  text-align: center;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #ffdd57;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+h4 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: rgb(242, 125, 86);
+}
+
+.options .form-check {
+  margin-bottom: 10px;
+}
+
+.form-check-label {
+  font-size: 1.1rem;
+}
+
+.form-check-input {
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.form-check-input:hover + .form-check-label {
+  color: #2cb958;
+}
+
+.btn {
+  background-color: #2e6096;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.1);
+}
+
+.score {
+  margin-top: 20px;
+}
+
+h4, .score h2 {
+  margin-bottom: 10px;
+}
+
+h5{
+  color: aqua;
+}
